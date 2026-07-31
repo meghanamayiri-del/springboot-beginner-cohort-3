@@ -1,4 +1,4 @@
-package com.meghana.springboot_beginner_cohort_3;
+package com.being_infinity.springboot_beginner_cohort_3;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
